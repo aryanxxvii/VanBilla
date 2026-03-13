@@ -1,0 +1,42 @@
+{
+    "name":  "vanbilla-vscode-theme",
+    "displayName":  "VanBilla",
+    "description":  "VanBilla theme for VS Code",
+    "version":  "0.0.1",
+    "publisher":  "totoshi",
+    "icon":  "icon.png",
+    "galleryBanner":  {
+                          "color":  "#1b1f23",
+                          "theme":  "dark"
+                      },
+    "engines":  {
+                    "vscode":  "^1.80.0"
+                },
+    "categories":  [
+                       "Themes"
+                   ],
+    "contributes":  {
+                        "themes":  [
+                                       {
+                                           "label":  "VanBilla Dark",
+                                           "uiTheme":  "vs-dark",
+                                           "path":  "./themes/vanbilla-dark.json"
+                                       },
+                                       {
+                                           "label":  "VanBilla Darker",
+                                           "uiTheme":  "vs-dark",
+                                           "path":  "./themes/vanbilla-darker.json"
+                                       },
+                                       {
+                                           "label":  "VanBilla Darkest",
+                                           "uiTheme":  "vs-dark",
+                                           "path":  "./themes/vanbilla-darkest.json"
+                                       },
+                                       {
+                                           "label":  "VanBilla Light",
+                                           "uiTheme":  "vs",
+                                           "path":  "./themes/vanbilla-light.json"
+                                       }
+                                   ]
+                    }
+}
